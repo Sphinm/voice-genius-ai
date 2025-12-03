@@ -1,0 +1,7 @@
+{
+  "name": "NoteGenius AI",
+  "description": "An intelligent voice note application that transcribes audio and generates Notion-style structured summaries using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
